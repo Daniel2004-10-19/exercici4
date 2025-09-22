@@ -5,3 +5,4 @@
 Practica 2 fent fork
 - [Iker Patiño](files/perromolon.jpg)
 - [DPD](files/dpd.md)
+- [Daniel Ibanez](files/img.jpeg)
